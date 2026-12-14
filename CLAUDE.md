@@ -20,6 +20,12 @@ or code. Never ask her to run commands or edit files.
    instead of guessing. If a request would remove a lot of content, confirm with her first.
 6. Follow-ups: when she comments `@claude …` on the pull request, push the fix to the same
    branch.
+7. Follow-ups on the issue: she may reply on the issue instead of the pull request. If so,
+   you get a new branch from `main`. Look for an earlier open PR of yours for the same issue
+   (`gh pr list --state open`; its branch starts with `claude/issue-<number>-`). If there is
+   one, read it with `gh pr diff <n>` and include its changes in your new PR, so the new PR
+   is complete on its own. After your run, the workflow closes the older PR automatically.
+   Don't close it yourself.
 
 ## Site rules
 - Company details (address, phone, email, hours) live only in `src/_data/company.json`.

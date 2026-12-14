@@ -26,6 +26,25 @@ it. Netlify does the rest; the change is live in about a minute.
 You do not need to know how to code to do this. You just need to be able to describe
 what you want changed, and confirm the assistant's summary of what it did before it pushes.
 
+### Asking Claude for a change through GitHub (no tools to install)
+
+1. Go to https://github.com/Bartlebyy/magna-tech-site/issues/new/choose and pick
+   **Website change**.
+2. Give it a short title (for example "Update Stas's photo"). Fill in the form in plain
+   English. Drag any photos or documents into the box and say what each one is for.
+   Keep the `@claude` at the top: that's what calls Claude.
+3. Click **Create**. Within a few minutes Claude replies on the issue with a link to a
+   **pull request**, which is a proposed change that isn't live yet.
+4. Open the pull request. After a minute or two Netlify adds a **Deploy Preview** link.
+   Open it to see the site with your change.
+5. Want something different? Comment on the pull request starting with `@claude` (for
+   example "@claude make the photo a bit smaller") and Claude updates it.
+6. Happy with it? Click **Merge pull request**, or ask Diego to. The live site updates
+   about a minute later.
+
+Claude only responds to approved accounts, and nothing reaches the live site until a pull
+request is merged. If something goes wrong, any merged change can be undone.
+
 ## 4. Where common things live
 
 | What you want to change | File |

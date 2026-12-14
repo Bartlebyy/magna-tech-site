@@ -39,8 +39,10 @@ what you want changed, and confirm the assistant's summary of what it did before
    Open it to see the site with your change.
 5. Want something different? Comment on the pull request starting with `@claude` (for
    example "@claude make the photo a bit smaller") and Claude updates it.
-6. Happy with it? Click **Merge pull request**, or ask Diego to. The live site updates
-   about a minute later.
+6. Happy with it? Click **Merge pull request** yourself, no approval needed. The live
+   site updates about a minute later. The only exception: if the pull request changes
+   something other than the website itself (settings or automation), GitHub shows
+   **Review required** and Diego has to look at it first.
 
 Claude only responds to approved accounts, and nothing reaches the live site until a pull
 request is merged. If something goes wrong, any merged change can be undone.

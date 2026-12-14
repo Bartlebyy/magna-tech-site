@@ -25,6 +25,7 @@ permalink: "/about/key-staff/"
     <div class="people-grid">
       {% for person in staff %}
       <div class="person">
+        {% if person.photo %}<img src="{{ person.photo }}" alt="Portrait of {{ person.name }}" class="person-photo" width="120" height="120" loading="lazy">{% endif %}
         <strong>{{ person.name }}</strong>
         <div class="role">{{ person.role }}</div>
       </div>

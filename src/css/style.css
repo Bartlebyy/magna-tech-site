@@ -304,6 +304,7 @@ section.block { padding: 3rem 0; }
 /* ---- Staff / office list ---- */
 .people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
 .people-grid .person { border-left: 3px solid var(--brass); padding-left: 0.8rem; }
+.people-grid .person-photo { display: block; width: 120px; height: 120px; object-fit: cover; border-radius: var(--radius); margin-bottom: 0.5rem; }
 .people-grid .person .role { color: var(--muted); font-size: 0.9rem; }
 
 .office-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; }

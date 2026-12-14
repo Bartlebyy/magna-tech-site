@@ -67,7 +67,24 @@ jobs:
             actions: read
           claude_args: |
             --max-turns 60
-            --allowedTools "Edit,Write,Read,Glob,Grep,WebFetch,Bash(npm run build:*),Bash(gh pr create:*),Bash(gh pr view:*),Bash(gh pr list:*),Bash(gh pr close:*),Bash(gh issue view:*),Bash(curl:*),Bash(convert:*),Bash(identify:*),Bash(pdftotext:*),Bash(ls:*),Bash(mkdir:*),Bash(mv:*),Bash(cp:*)"
+            --allowedTools "Edit,Write,Read,Glob,Grep,WebFetch,Bash(npm run build:*),Bash(gh pr create:*),Bash(gh pr view:*),Bash(gh pr list:*),Bash(gh pr diff:*),Bash(gh issue view:*),Bash(curl:*),Bash(convert:*),Bash(identify:*),Bash(pdftotext:*),Bash(ls:*),Bash(mkdir:*),Bash(mv:*),Bash(cp:*)"
+
+      # A follow-up on the issue (rather than on the PR) always gets a new branch and a new PR.
+      # Keep only the newest open Claude PR for this issue and close the older ones.
+      - name: Close superseded PRs for this issue
+        if: github.event_name == 'issues' || (github.event_name == 'issue_comment' && !github.event.issue.pull_request)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          prs=$(gh pr list -R "$REPO" --state open --limit 100 --json number,headRefName,createdAt \
+            --jq "[.[] | select(.headRefName | startswith(\"claude/issue-${NUMBER}-\"))] | sort_by(.createdAt) | reverse | map(.number) | @sh")
+          eval "set -- $prs"
+          [ "$#" -gt 1 ] || exit 0
+          newest=$1; shift
+          for old in "$@"; do
+            gh pr close "$old" -R "$REPO" --comment "Replaced by #${newest}, which includes these changes plus the latest request."
+          done
 
   report-failure:
     needs: claude

@@ -5,7 +5,7 @@
 # Auth: the CLAUDE_CODE_OAUTH_TOKEN repo secret, created with `claude setup-token`.
 # The repo is public, so only the accounts in ALLOWED below can start a run.
 #
-# Usage limits: max 20 Claude runs per 24 hours (see "Check the daily limit"), Sonnet model,
+# Usage limits: max 50 Claude runs per 24 hours (see "Check the daily limit"), Sonnet model,
 # 30 turns and 15 minutes per run.
 #
 # Jobs:
@@ -57,7 +57,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           RUN_ID: ${{ github.run_id }}
-          DAILY_LIMIT: 20
+          DAILY_LIMIT: 50
         run: |
           since=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
           ids=$(gh api "repos/$REPO/actions/workflows/claude.yml/runs?created=>=$since&per_page=100" \

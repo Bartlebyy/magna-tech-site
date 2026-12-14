@@ -44,7 +44,7 @@ what you want changed, and confirm the assistant's summary of what it did before
    images and styles. If a request needs a settings change, Claude says it needs Diego
    and changes nothing.
 
-Claude runs on Diego's Claude plan, with a safety cap: at most 20 requests a day per website,
+Claude runs on Diego's Claude plan, with a safety cap: at most 50 Claude runs a day per website (a request plus follow-ups is usually 2–4),
 using the Sonnet model. If the cap is reached, Claude posts a ⏸️ note: try again tomorrow.
 
 Claude only responds to approved accounts, and nothing reaches the live site until a pull

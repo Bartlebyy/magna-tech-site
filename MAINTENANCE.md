@@ -45,6 +45,25 @@ what you want changed, and confirm the assistant's summary of what it did before
 Claude only responds to approved accounts, and nothing reaches the live site until a pull
 request is merged. If something goes wrong, any merged change can be undone.
 
+### If nothing happens, or something goes wrong
+
+GitHub emails you each time Claude replies. Claude usually replies within **1–5 minutes**.
+
+- **No reply after 5 minutes?** Open your issue and check that your message has
+  **@claude** in it. Claude ignores messages without it. Add a new comment that starts with
+  `@claude` and repeats your request.
+- **A ⚠️ "Something went wrong" message?** Your website wasn't changed. Follow the steps in
+  that message: wait 10 minutes and comment `@claude please try again`. If it keeps failing,
+  try again a few hours later (Claude may have reached its usage limit).
+- **A 👋 reminder about @claude?** You wrote a comment without @claude. If it was meant for
+  Claude, comment again and start with `@claude`.
+- **Claude asked you a question?** Answer it in a comment that starts with `@claude`.
+- **The Deploy Preview shows a red ❌ or looks broken?** Comment on the pull request:
+  `@claude the preview isn't working, please fix it`.
+- **The change isn't what you meant?** Comment on the pull request:
+  `@claude that's not right, I meant …`. Claude updates the same pull request.
+- **Still stuck the next day?** Message Diego with the link to your issue.
+
 ## 4. Where common things live
 
 | What you want to change | File |

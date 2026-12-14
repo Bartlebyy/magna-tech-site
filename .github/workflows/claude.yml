@@ -67,7 +67,7 @@ jobs:
             actions: read
           claude_args: |
             --max-turns 60
-            --allowedTools "Edit,Write,Read,Glob,Grep,WebFetch,Bash(npm run build:*),Bash(gh pr create:*),Bash(gh pr view:*),Bash(gh issue view:*),Bash(curl:*),Bash(convert:*),Bash(identify:*),Bash(pdftotext:*),Bash(ls:*),Bash(mkdir:*),Bash(mv:*),Bash(cp:*)"
+            --allowedTools "Edit,Write,Read,Glob,Grep,WebFetch,Bash(npm run build:*),Bash(gh pr create:*),Bash(gh pr view:*),Bash(gh pr list:*),Bash(gh pr close:*),Bash(gh issue view:*),Bash(curl:*),Bash(convert:*),Bash(identify:*),Bash(pdftotext:*),Bash(ls:*),Bash(mkdir:*),Bash(mv:*),Bash(cp:*)"
 
   report-failure:
     needs: claude

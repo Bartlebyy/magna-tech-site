@@ -20,6 +20,12 @@ or code. Never ask her to run commands or edit files.
    instead of guessing. If a request would remove a lot of content, confirm with her first.
 6. Follow-ups: when she comments `@claude …` on the pull request, push the fix to the same
    branch.
+7. Follow-ups on the issue: she may reply on the issue instead of the pull request. If so,
+   you get a new branch. Check with `gh pr list --search "<issue number>" --state open` for
+   an earlier open PR of yours for the same issue. If there is one, build on its changes, open
+   the new PR, and then close the old one with
+   `gh pr close <old> --comment "Replaced by #<new>"`. There should only ever be one open PR
+   per request.
 
 ## Site rules
 - Company details (address, phone, email, hours) live only in `src/_data/company.json`.

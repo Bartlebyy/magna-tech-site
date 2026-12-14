@@ -1,0 +1,12 @@
+# Who has to review what.
+#
+# Website content (everything under src/: text, data, images, styles, templates)
+# needs no review. Anyone with write access can merge it themselves.
+#
+# Everything else (automation, build settings, Netlify config, CLAUDE.md, docs)
+# needs Diego's approval before it can be merged.
+#
+# The last matching rule wins, so the src/ line (with no owner) overrides the * line.
+
+*       @Bartlebyy
+/src/

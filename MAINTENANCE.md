@@ -49,14 +49,14 @@ request is merged. If something goes wrong, any merged change can be undone.
 
 GitHub emails you each time Claude replies. Claude usually replies within **1–5 minutes**.
 
-- **No reply after 5 minutes?** Open your issue and check that your message has
-  **@claude** in it. Claude ignores messages without it. Add a new comment that starts with
-  `@claude` and repeats your request.
+- **A 👋 reminder?** You forgot **@claude**, so Claude didn't see your message. Write it
+  again starting with `@claude`. If it was just a note, ignore the reminder.
 - **A ⚠️ "Something went wrong" message?** Your website wasn't changed. Follow the steps in
   that message: wait 10 minutes and comment `@claude please try again`. If it keeps failing,
   try again a few hours later (Claude may have reached its usage limit).
-- **A 👋 reminder about @claude?** You wrote a comment without @claude. If it was meant for
-  Claude, comment again and start with `@claude`.
+- **No reply at all after 10 minutes** (no 👋, no ⚠️, nothing)? GitHub was probably busy.
+  Comment `@claude please try again`. If there's still nothing after another 10 minutes,
+  message Diego with the link to your issue.
 - **Claude asked you a question?** Answer it in a comment that starts with `@claude`.
 - **The Deploy Preview shows a red ❌ or looks broken?** Comment on the pull request:
   `@claude the preview isn't working, please fix it`.

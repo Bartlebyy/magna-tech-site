@@ -307,6 +307,7 @@ section.block { padding: 3rem 0; }
 .people-grid .person .role { color: var(--muted); font-size: 0.9rem; }
 
 .office-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; }
+.office-grid + p { margin-top: 2.5rem; }
 .office-card { background: var(--white); border: 1px solid #ddd4bf; padding: 1.2rem; }
 .office-card h3 { font-size: 1rem; margin-bottom: 0.2em; }
 .office-card .kind {

@@ -41,6 +41,7 @@ permalink: "/partnership/our-offices-and-agents/"
         <span class="kind">{{ office.type }}</span>
         <h3>{{ office.name }}</h3>
         {% if office.label %}<p class="text-muted">{{ office.label }}</p>{% endif %}
+        {% if office.address %}<p>{{ office.address }}</p>{% endif %}
         {% if office.contact %}<p>Contact: {{ office.contact }}</p>{% endif %}
         {% if office.phone %}<p>Tel: {{ office.phone }}</p>{% endif %}
       </div>

@@ -1,5 +1,5 @@
 {
-  "_note": "Verified: false means this entry is carried over from the current site and needs a yes/still-active check before launch (open question Q-03 in the decision log). Fax numbers were dropped site-wide per D-007, except procurement contacts that may still require fax \u2014 flag if so.",
+  "_note": "Verified: false means this entry is carried over from the current site and needs a yes/still-active check before launch (open question Q-03 in the decision log). Fax numbers were dropped site-wide per D-007, except procurement contacts that may still require fax — flag if so.",
   "offices": [
     {
       "id": "usa-hq",
@@ -18,45 +18,45 @@
       "label": "Atlanta, GA",
       "address": "5886 Dodgen Road SW, Mableton, GA 30126",
       "phone": "(404) 305-0797",
-      "verified": false
+      "verified": true
     },
     {
       "id": "canada",
-      "type": "office",
-      "name": "Magna-Tech Electronic Canada",
+      "type": "agent",
+      "name": "Magna-Tech Electronic - Canada",
       "label": "Richmond Hill, Ontario",
       "address": "36 Westbury Crt, Richmond Hill, Ontario, Canada L4S 2L2",
       "contact": "Evgueni Rogozin",
       "phone": "+1 647 542 8788",
-      "verified": false
+      "verified": true
     },
     {
-      "id": "israel",
-      "type": "office",
-      "name": "Magna-Tech Electronic Israel",
-      "label": "Bat Yam",
+      "id": "emea",
+      "type": "agent",
+      "name": "Magna-Tech Electronic - EMEA",
+      "label": "Bat Yam, Israel",
       "address": "Abba Berdichev 8, Bat Yam 5931421, Israel",
+      "contact": "Stanislav Rogozin",
       "phone": "+972 50 964 0332",
-      "verified": false
+      "verified": true
     },
     {
       "id": "middle-east",
-      "type": "office",
+      "type": "agent",
       "name": "Magna-Tech Middle East",
       "label": "Lebanon, UAE, Jordan, Egypt",
       "contact": "Tony Habib",
       "phone": "+971 4 224 7484",
-      "verified": false
+      "verified": true
     },
     {
       "id": "saudi",
-      "type": "office",
-      "name": "MTE / Audio Visual Est.",
+      "type": "agent",
+      "name": "MTE / Audio Visual ME",
       "label": "Dammam, Saudi Arabia",
-      "address": "Jarir Plaza, Muqarabat District, Dammam, Saudi Arabia",
       "contact": "Shaukat Mehbob",
       "phone": "+966 3 840 9000",
-      "verified": false
+      "verified": true
     },
     {
       "id": "atlanta-agent",
@@ -64,14 +64,16 @@
       "name": "Cinevision",
       "label": "Atlanta, GA",
       "contact": "Steve Newton",
-      "verified": false
+      "phone": "(770) 455-8988",
+      "verified": true
     },
     {
       "id": "trinidad-agent",
       "type": "agent",
       "name": "Roger Wilson",
       "label": "Trinidad, W.I.",
-      "verified": false
+      "phone": "868-629-6822",
+      "verified": true
     }
   ]
 }
